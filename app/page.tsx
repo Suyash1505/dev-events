@@ -1,6 +1,6 @@
 import events from "@/lib/constants"
-import EventCard from "./components/EventCard"
-import ExploreBtn from "./components/ExploreBtn"
+import EventCard from "../components/EventCard"
+import ExploreBtn from "../components/ExploreBtn"
 
 
 const Home = () => {
